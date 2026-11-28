@@ -13,7 +13,7 @@ if (speed > 60){
 var country = 'EUA'
 
 if (country == 'BRAZIL'){
-    console.log('Brasilian')
+    console.log('Brazilian')
 } else if (country == 'CHINA'){
     console.log('Chinese')
 }else{

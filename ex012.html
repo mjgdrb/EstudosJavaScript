@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nationality System</title>
+    <style>
+        body {
+            background: lightpink;
+            font: normal 20pt Arial;
+        }
+    </style>
+</head>
+<body>
+    Where do you live?
+    <input type="text" name="txtcountry" id="txtcountry">
+    <input type="button" value="Verify" onclick="verificar()">
+    <div id="res">Result</div>
+
+    <script>
+        function verificar(){
+            var country = window.document.getElementById('txtcountry').value
+            var res = window.document.getElementById('res')
+            if (country == 'Brazil'){
+                res.innerText = 'Brazilian'
+            }else{
+                res.innerText = 'Foreigner'
+            }
+        }
+    </script>
+</body>
+</html>
