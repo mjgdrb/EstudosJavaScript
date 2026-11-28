@@ -1,10 +1,10 @@
-var agora = new Date()
-var hora = agora.getHours
+var now = new Date()
+var hour = agora.getHours
 
-if(hora < 12){
-    console.log('bom dia')
-}else if(hora >= 18){
-    console.log('boa noite')
+if(hour < 12){
+    console.log('good morning')
+}else if(hour >= 18){
+    console.log('good night')
 }else{
-    console.log('boa tarde')
+    console.log('good afternoon')
 }
