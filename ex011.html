@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eleventh document</title>
+    <style>
+        body {
+            background: lightblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Fine System</h1>
+    Car speed: <input type="number" name="txtspeed" id="txtspeed">
+    <input type="button" value="Verify" onclick="verify()">
+    <div id="res">Result</div>
+
+    <script>
+        function verify(){
+            var txtspeed = window.document.getElementById('txtspeed')
+            var speed = Number(txtspeed.value)
+            var res = window.document.getElementById('res')
+            if (speed > 60){
+                res.innerHTML = 'You received a fine'
+            }
+            else{
+                res.innerHTML = 'You are good'
+            }
+        }
+    </script>
+
+</body>
+</html>
