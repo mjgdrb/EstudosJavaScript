@@ -1,5 +1,5 @@
 body {
-background: rgb(15, 117, 201);
+background: rgb(139, 34, 180);
 font: normal 15pt Arial;
 }
 
@@ -16,6 +16,10 @@ width: 500px;
 margin: auto;
 box-shadow: 5px 5px 10px grey;
 
+}
+
+select#selecttable {
+    width: 150px;
 }
 
 footer {
