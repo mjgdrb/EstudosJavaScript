@@ -14,11 +14,22 @@
     <section>
 
         <div>
-            testing...
+            <p>Year of birth:
+                <input type="number" name="txtyear" id="txtyear" min="0">
+            </p>
+            <p>Gender:
+                <input type="radio" name="radgender" id="masc" checked>
+                <label for="masc">Masculine</label>
+                <input type="radio" name="radgender" id="fem">
+                <label for="fem">Feminine</label>
+            </p>
+            <p>
+                <input type="button" value="Verify" onclick="load()">
+            </p>
         </div>
 
-        <div>
-            hii
+        <div id="res">
+            Fill up your personal info above to check the result.
         </div>
  
     </section>
