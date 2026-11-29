@@ -3,22 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Work Model</title>
+    <title>Lets count</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Title</h1>
+        <h1>Lets count</h1>
     </header>
 
     <section>
 
-        <div>
-            testing...
+        <div id="data">
+            <p>
+                Start: 
+                <input type="number" name="txtstart" id="txtstart">
+            </p>
+            <p>
+                End:
+                <input type="number" name="txtend" id="txtend">
+
+            </p>
+            <p>
+                Step:
+                <input type="number" name="txtstep" id="txtstep">
+
+            </p>
+            
+            <p><input type="button" value="Count" onclick="count()"></p>
         </div>
 
-        <div>
-            hii
+
+        <div id="res">
+            Counting...
         </div>
  
     </section>
