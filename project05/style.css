@@ -20,6 +20,7 @@ box-shadow: 5px 5px 10px grey;
 
 select#selecttable {
     width: 150px;
+    margin-top: 15px;
 }
 
 footer {
