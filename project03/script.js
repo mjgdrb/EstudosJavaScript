@@ -15,7 +15,6 @@ function count(){
 
         res.innerHTML = '🟩 '
 
-
         if(step == 0){
             step = 1
         }
@@ -27,10 +26,8 @@ function count(){
         if(end < start && step < 0 ){
             for(start; start >= end; start += step){
                 res.innerHTML += `${start} \u{1F449}`
-                
             }
         res.innerHTML += `\u{1F3C1}`
-
         }
 
         if(end > start && step > 0 ){
@@ -39,9 +36,6 @@ function count(){
             }
         res.innerHTML += `\u{1F3C1}` 
         }
-
     }
-
-    
      
 }
